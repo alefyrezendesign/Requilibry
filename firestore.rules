@@ -1,0 +1,19 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Substitua pelos dois e-mails usados no Firebase Authentication.
+    function autorizado() {
+      return request.auth != null && request.auth.token.email in [
+        'alefy@example.com',
+        'medley@example.com'
+      ];
+    }
+    match /dias/{dia} {
+      allow read: if autorizado();
+      allow create, update: if autorizado()
+        && request.resource.data.keys().hasOnly(['checks'])
+        && request.resource.data.checks is map;
+      allow delete: if false;
+    }
+  }
+}
