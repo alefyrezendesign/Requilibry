@@ -17,3 +17,7 @@ O SDK público está configurado em `config.js`. Nenhuma senha, token administra
 O banco utiliza o documento privado `familia/config` com campo string `uid` igual ao UID da conta familiar do Firebase Authentication. O acesso do cliente se limita a essa conta. Regras em `firestore.rules`.
 
 Para manter o custo zero, usar o plano Spark, sem contratar recursos pagos; há cotas do provedor. A hospedagem está vinculada ao GitHub via Vercel. Para testar localmente, servir os arquivos com um servidor HTTP (por exemplo, `python -m http.server 8080`). O acesso local ao banco pode depender das configurações de domínio do Firebase.
+
+## Interface de rotina
+
+A navegação possui as visões Hoje, Semana, Mês e Áreas. Filtros de pessoa, categoria, período e situação não alteram registros. Os detalhes, a conclusão e a dispensa de lembretes condicionais são acessíveis nos cartões. A troca de papéis é registrada no próprio documento daquele dia, na chave `checks.__swap`, sem alterar a alternância dos demais dias. As chaves de tarefas anteriores foram preservadas para manter o histórico.
