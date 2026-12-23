@@ -84,3 +84,192 @@ dialog{padding:0;border:0;border-radius:24px;box-shadow:0 12px 70px #192d2550;ma
 .swap-preview .ui-icon{width:24px;height:24px;color:#526d60}
 .profile-option b .ui-icon{width:20px;height:20px}
 @media(max-width:760px){.period-icon .ui-icon{width:19px;height:19px}.cal-icons{gap:2px}.cal-icons .ui-icon{width:10px;height:10px}.mobile-nav .navigation .ui-icon{width:23px;height:23px}.category-icon .ui-icon{width:23px;height:23px}}
+
+/* UI refinement: hierarchy, generous spacing and a checklist rather than a dashboard. */
+:root{--line:#e0e6e1;--radius:16px;--shadow:0 2px 7px #1d392306;--blue:#2165a2;--blue-soft:#e1effb;--pink:#a14476;--pink-soft:#f8e6ef;--yellow:#92670f;--yellow-soft:#fff1c9}
+.page{padding-top:30px}
+.page-heading{margin-bottom:18px}
+.filter-person{margin-bottom:24px;gap:5px;padding:5px;border-radius:13px}
+.filter-person button{min-height:44px;padding:8px 16px;gap:8px}
+.person-dot,.person .person-dot,.filter-person .person-dot{display:inline-flex;align-items:center;justify-content:center;border-radius:50%;width:23px;height:23px;flex:none}
+.person-dot .ui-icon{width:15px;height:15px;stroke-width:1.9}
+.person-dot.alefy,.person.alefy .person-dot{background:var(--blue-soft);color:var(--blue)}
+.person-dot.medley,.person.medley .person-dot{background:var(--pink-soft);color:var(--pink)}
+.person-dot.both,.person.both .person-dot{background:var(--yellow-soft);color:var(--yellow)}
+.person{font-size:12px;gap:6px}
+.person .person-dot{width:22px;height:22px}
+.person .person-dot .ui-icon{width:14px;height:14px}
+.dashboard{gap:26px}
+.roles-card{padding:20px;margin-bottom:28px}
+.roles-card .section-title{margin-bottom:16px;gap:8px;align-items:center}
+.roles-card h2{font-size:20px}
+.swap-button{display:inline-flex;align-items:center;justify-content:center;gap:7px;color:var(--green-dark);font-size:13px;font-weight:700;padding:9px 12px;border:1px solid #d6e2d9;border-radius:10px;background:#fff;white-space:nowrap;min-height:38px}
+.swap-button .ui-icon{width:16px;height:16px}
+.swap-button:hover{background:#edf5ee}
+.role-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.role-grid>div.role-panel{display:block;min-width:0;padding:15px;border:1px solid #e2e8ee;border-radius:13px;background:#f8fafc}
+.role-grid>div.role-panel.medley{border-color:#efdee7;background:#fcf8fa}
+.role-person{display:flex;gap:10px;align-items:center;padding-bottom:13px;border-bottom:1px solid #e3e8ec}
+.role-panel.medley .role-person{border-color:#f0e1e8}
+.role-person .person-dot{width:36px;height:36px}
+.role-person .person-dot .ui-icon{width:21px;height:21px}
+.role-person b,.role-person small{display:block}
+.role-person b{font-size:16px;line-height:1.25;color:var(--ink);font-weight:780}
+.role-person small{font-size:12px;line-height:1.35;font-weight:650;margin-top:3px;color:var(--muted)}
+.role-panel ul{list-style:none;display:grid;gap:10px;margin:13px 0 0;padding:0}
+.role-panel li{display:flex;align-items:flex-start;gap:8px;font-size:13px;line-height:1.4;color:#40534a;font-weight:560}
+.role-panel li>.ui-icon{width:15px;height:15px;margin-top:2px;color:#53758d;stroke-width:1.75}
+.role-panel.medley li>.ui-icon{color:#a46285}
+.role-extras{padding-top:14px;margin-top:16px;border-top:1px solid #e8ede9}
+.role-extras h3{font-size:12px;color:#64766b;letter-spacing:0;font-weight:720;margin-bottom:8px}
+.extra-list{display:flex;flex-wrap:wrap;gap:7px}
+.extra-chip{display:inline-flex;align-items:center;gap:6px;background:#f7f9f7;border:1px solid #e3e9e4;border-radius:8px;font-size:12px;font-weight:650;padding:5px 7px;min-height:32px}
+.extra-chip .person .person-dot{width:19px;height:19px}
+.extra-chip .person .person-dot .ui-icon{width:13px;height:13px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.agenda-head{margin:0 0 13px}
+.agenda-head h2{font-size:23px}
+.agenda-controls{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:13px}
+.quick-periods{display:flex;gap:8px}
+.quick-period{display:flex;align-items:center;justify-content:center;gap:8px;flex:1;min-height:43px;background:#f5f7f5;color:#4e6356;font-weight:700;border:1px solid #e5eae5;border-radius:9px;font-size:14px}
+.quick-period .ui-icon{width:17px;height:17px}
+.quick-period.active{background:#e2f0e7;border-color:#a9cdbc;color:#1b674c}
+.period-grid{margin:0;gap:8px}
+.period-button,.period-button.active{padding:11px 10px;gap:5px;min-height:83px;background:#fff;border:1px solid #dfe6e0;border-radius:11px}
+.period-button.active{background:#e9f4ed;border-color:#348b66;box-shadow:inset 0 0 0 1px #348b66}
+.period-button strong{font-size:14px}
+.period-button small{font-size:11px;color:#6d7d71}
+.period-icon .ui-icon{width:21px;height:21px}
+.task-section-head{display:flex;align-items:center;justify-content:space-between;margin:25px 0 12px;gap:12px}
+.task-section-head h2{font-size:23px}
+.task-section-head .muted{margin-top:3px}
+.task-quantity{font-size:13px;color:#617267;flex:none}
+.task-filters{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:15px}
+.filter-field{min-width:0;display:block}
+.filter-field>span:first-child{font-size:12px;font-weight:700;color:#607367;display:block;margin:0 0 6px 1px}
+.select-shell{min-width:0;display:flex;position:relative;align-items:center;background:white;border:1px solid var(--line);height:45px;border-radius:10px}
+.select-shell>.ui-icon:first-child{position:absolute;left:12px;width:18px;height:18px;color:#668075;pointer-events:none}
+.select-shell>.ui-icon:last-child{position:absolute;right:10px;width:17px;height:17px;color:#668075;pointer-events:none}
+.select-shell select{width:100%;height:100%;min-width:0;background:none;border:0;color:#31463a;font:inherit;font-size:14px;font-weight:650;padding:0 34px 0 38px;appearance:none;border-radius:10px;text-overflow:ellipsis;cursor:pointer}
+.select-shell:focus-within{outline:2px solid #3f9671;outline-offset:2px}
+.tasks{gap:10px}
+.task-card,.task-card.highlight{padding:16px 12px 16px 15px;gap:12px;border-radius:14px}
+.task-content{gap:7px}
+.task-name{font-size:18px;line-height:1.35}
+.category-label{font-size:12px}
+.task-time{font-size:12px}
+.task-check{width:30px;height:30px}
+.detail-arrow{width:25px}
+.task-group{font-size:15px;margin-top:18px;margin-bottom:3px}
+.side .area-row{gap:12px;padding:12px 0}
+.area-row>.ui-icon{width:18px;height:18px;color:#809389}
+.side .surface{padding:20px}
+.week-list{gap:13px}
+.week-card,.week-card.is-today{padding:17px;gap:16px;min-height:113px}
+.week-card.is-today{padding:16px}
+.week-roles{gap:7px}
+.week-roles>div{gap:10px}
+.week-roles .person{min-width:78px}
+.week-card .specials{margin:10px 0 0}
+.month-legend{gap:14px}
+.month-legend .person-dot{width:22px;height:22px}
+.month-legend .person-dot .ui-icon{width:14px;height:14px}
+.cal-role{display:inline-flex;align-items:center;gap:5px;padding:0;background:none!important;font-size:11px}
+.cal-role .person-dot{width:21px;height:21px}
+.cal-role .person-dot .ui-icon{width:13px;height:13px}
+.calendar-day{min-height:96px}
+.cal-icons{margin-top:3px}
+.areas-grid{gap:14px}
+.category-card{padding:22px;min-height:155px;border-radius:16px}
+.category-card-head{margin-bottom:16px}
+.category-card h2{font-size:21px}
+.category-card p{font-size:14px;min-height:0;margin-top:7px;line-height:1.45}
+.swap-preview-label{font-size:13px;font-weight:700;color:#536e5f;margin-bottom:8px}
+.swap-preview{margin-top:0}
+@media(max-width:760px){
+ .page{padding:19px 16px 27px}
+ .page-heading{margin-bottom:16px}
+ .page-heading h1{font-size:29px}
+ .page-heading p{margin-top:5px}
+ .filter-person{margin-bottom:20px}
+ .filter-person button{min-height:44px;padding:7px 5px;font-size:13px;gap:6px}
+ .filter-person .person-dot{width:24px;height:24px}
+ .roles-card{padding:14px;margin-bottom:23px}
+ .roles-card h2{font-size:18px}
+ .roles-card .section-title{margin-bottom:12px;gap:8px}
+ .swap-button{font-size:12px;min-height:36px;padding:7px 8px;gap:5px}
+ .role-grid{gap:8px}
+ .role-grid>div.role-panel{padding:11px 9px}
+ .role-person{gap:7px;padding-bottom:10px}
+ .role-person .person-dot{width:30px;height:30px}
+ .role-person .person-dot .ui-icon{width:19px;height:19px}
+ .role-person b{font-size:15px}
+ .role-person small{font-size:10px;line-height:1.25;margin-top:3px}
+ .role-panel ul{gap:9px;margin-top:11px}
+ .role-panel li{gap:6px;font-size:12px;line-height:1.4}
+ .role-panel li>.ui-icon{width:13px;height:13px}
+ .role-extras{padding-top:11px;margin-top:13px}
+ .extra-chip{font-size:11px;padding:4px 6px;min-height:29px}
+ .agenda-head{margin-bottom:11px}
+ .agenda-head h2{font-size:21px}
+ .agenda-controls{padding:10px;gap:10px;border-radius:14px}
+ .quick-period{min-height:42px;font-size:13px}
+ .period-grid{gap:5px}
+ .period-button,.period-button.active{padding:8px 5px;min-height:75px;gap:4px}
+ .period-button strong{font-size:11px;letter-spacing:-.01em}
+ .period-button small{font-size:10px;white-space:nowrap}
+ .period-icon .ui-icon{width:20px;height:20px}
+ .task-section-head{margin:21px 0 13px}
+ .task-section-head h2{font-size:22px}
+ .task-filters{gap:9px;margin-bottom:14px}
+ .select-shell{height:44px}
+ .select-shell>.ui-icon:first-child{left:10px;width:15px;height:15px}
+ .select-shell>.ui-icon:last-child{right:7px;width:15px;height:15px}
+ .select-shell select{padding:0 26px 0 31px;font-size:13px}
+ .task-card,.task-card.highlight{padding:15px 9px 15px 12px;gap:10px}
+ .task-name{font-size:17px}
+ .task-content{gap:7px}
+ .task-check{width:29px;height:29px}
+ .detail-arrow{width:20px}
+ .category-label{font-size:11px}
+ .week-card,.week-card.is-today{padding:15px;gap:13px;min-height:111px}
+ .week-card.is-today{padding:14px}
+ .month-legend{gap:10px}
+ .month-legend .person-dot{width:21px;height:21px}
+ .calendar-day{min-height:80px;align-items:center;padding:6px 2px}
+ .calendar-day.current{padding:5px 1px}
+ .cal-number{font-size:15px}
+ .cal-role{font-size:9px;flex-direction:column;gap:1px}
+ .cal-role:not(.single)>span:last-child{display:none}
+ .cal-role .person-dot{width:21px;height:21px}
+ .cal-icons{margin-top:1px;justify-content:center}
+ .areas-grid{gap:11px}
+ .category-card{padding:15px 13px;min-height:148px}
+ .category-card-head{margin-bottom:14px}
+ .category-card h2{font-size:19px}
+ .category-card p{font-size:13px}
+}
+@media(max-width:360px){
+ .page{padding:15px 12px 22px}
+ .roles-card{padding:10px}
+ .roles-card h2{font-size:17px}
+ .role-grid>div.role-panel{padding:9px 7px}
+ .role-person{gap:5px}
+ .role-person .person-dot{width:26px;height:26px}
+ .role-person .person-dot .ui-icon{width:17px;height:17px}
+ .role-person b{font-size:14px}
+ .role-panel li{font-size:11px}
+ .period-button,.period-button.active{padding:7px 3px}
+ .period-button strong{font-size:10px}
+ .period-button small{font-size:9px}
+ .select-shell select{font-size:12px}
+}
+.role-toggle{display:flex;align-items:center;gap:7px;padding:0;text-align:left;font-size:inherit;font-weight:inherit;letter-spacing:inherit;line-height:1.25;min-height:36px}
+.role-toggle .ui-icon{width:16px;height:16px;color:#5a7164;transform:rotate(-90deg);transition:transform .12s}
+.role-toggle[aria-expanded=true] .ui-icon{transform:rotate(0)}
+.role-mini-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.role-mini-grid>div{padding:10px 12px;border-radius:10px;background:#f5f8f6}
+.role-mini-grid>div>span:last-child{display:block;font-size:12px;color:#65756b;margin:5px 0 0 2px}
+.role-panel li{font-weight:500}
+@media(max-width:760px){.role-person small{font-size:11px}.role-panel li{font-size:12.5px}.role-toggle{gap:4px}.role-toggle .ui-icon{width:13px;height:13px}.role-mini-grid>div{padding:9px}.role-mini-grid>div>span:last-child{font-size:11px}}
+@media(max-width:360px){.role-toggle{font-size:16px}.role-person small{font-size:10px}.role-panel li{font-size:11.5px}}

@@ -1,5 +1,10 @@
 // Small, locally bundled outline icon set. No external font or network dependency.
 const paths={
+  user:'<circle cx="12" cy="7.5" r="3.5"/><path d="M4.5 21v-2.5a5 5 0 0 1 5-5h5a5 5 0 0 1 5 5V21"/>',
+  users:'<path d="M16 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2m18 0v-2a4 4 0 0 0-3-3.9M16 4.2a3.5 3.5 0 0 1 0 6.6"/><circle cx="9.5" cy="7.5" r="3.5"/>',
+  clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+  chevronDown:'<path d="m6 9 6 6 6-6"/>',
+  filter:'<path d="M4 6h16M7 12h10m-7 6h4"/>',
   home:'<path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-8h6v8"/>',
   baby:'<path d="M12 3c1.7 0 2.5 1 2.5 2.2S13.5 7 12 7"/><path d="M9 5.2a8 8 0 0 0-5.2 6 2 2 0 1 0 0 4 8.5 8.5 0 0 0 16.4 0 2 2 0 1 0 0-4A8 8 0 0 0 12 5"/><path d="M9 15.5c1.7 1.7 4.3 1.7 6 0"/><path d="M8.5 12h.01m7 0h.01" stroke-width="2.8"/>',
   utensils:'<path d="M4 3v6a3 3 0 0 0 6 0V3M7 3v18M20 3c-3 0-5 4-5 8v2h5m0-10v18"/>',
