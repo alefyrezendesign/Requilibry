@@ -53,3 +53,34 @@ dialog{padding:0;border:0;border-radius:24px;box-shadow:0 12px 70px #192d2550;ma
   .mobile-nav .navigation button{min-height:53px;padding:6px 4px}
 }
 @media(max-width:360px){.period-button{padding:6px 4px}.period-button.active{padding:5px 3px}.role-grid>div{gap:3px}.role-grid strong{font-size:11px}}
+
+/* Unified outline iconography, independent of emoji and OS fonts. */
+.ui-icon{display:inline-block;width:1em;height:1em;flex:none;vertical-align:middle}
+.logo-mark .ui-icon{width:23px;height:23px;stroke-width:1.8}
+.account-button .ui-icon{width:21px;height:21px;color:var(--green-dark)}
+.navigation button>span{display:grid;place-items:center}
+.navigation .ui-icon{width:22px;height:22px;stroke-width:1.8}
+.account-link .ui-icon{width:17px;height:17px;margin-right:5px}
+.icon-button .ui-icon,.detail-arrow .ui-icon,.chevron .ui-icon{width:20px;height:20px}
+.icon-button,.detail-arrow{display:grid;place-items:center}
+.category-label{gap:4px}
+.category-label .ui-icon{width:13px;height:13px;stroke-width:2}
+.category-filter button>span{display:inline-flex;align-items:center}
+.category-filter .ui-icon{width:16px;height:16px;margin-right:2px}
+.category-icon .ui-icon{width:24px;height:24px}
+.period-icon{display:flex;align-items:center}
+.period-icon .ui-icon{width:22px;height:22px}
+.special{display:inline-flex;align-items:center;gap:4px}
+.special .ui-icon{width:13px;height:13px;color:#557263}
+.cal-icons{display:flex;align-items:center;flex-wrap:wrap;gap:3px;color:#526d60}
+.cal-icons .ui-icon{width:15px;height:15px;stroke-width:1.9}
+.month-rule>span .ui-icon{width:24px;height:24px;color:#526d60}
+.time-item>span .ui-icon{width:20px;height:20px;color:#526d60}
+.empty>div .ui-icon,.task-check .ui-icon{width:21px;height:21px;stroke-width:2.5}
+.roles-card .text-button{display:flex;align-items:center;gap:5px}
+.roles-card .text-button .ui-icon{width:16px;height:16px}
+.close-button{display:grid;place-items:center}
+.close-button .ui-icon{width:20px;height:20px}
+.swap-preview .ui-icon{width:24px;height:24px;color:#526d60}
+.profile-option b .ui-icon{width:20px;height:20px}
+@media(max-width:760px){.period-icon .ui-icon{width:19px;height:19px}.cal-icons{gap:2px}.cal-icons .ui-icon{width:10px;height:10px}.mobile-nav .navigation .ui-icon{width:23px;height:23px}.category-icon .ui-icon{width:23px;height:23px}}

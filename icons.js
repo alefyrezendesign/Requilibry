@@ -1,0 +1,31 @@
+// Small, locally bundled outline icon set. No external font or network dependency.
+const paths={
+  home:'<path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-8h6v8"/>',
+  baby:'<path d="M12 3c1.7 0 2.5 1 2.5 2.2S13.5 7 12 7"/><path d="M9 5.2a8 8 0 0 0-5.2 6 2 2 0 1 0 0 4 8.5 8.5 0 0 0 16.4 0 2 2 0 1 0 0-4A8 8 0 0 0 12 5"/><path d="M9 15.5c1.7 1.7 4.3 1.7 6 0"/><path d="M8.5 12h.01m7 0h.01" stroke-width="2.8"/>',
+  utensils:'<path d="M4 3v6a3 3 0 0 0 6 0V3M7 3v18M20 3c-3 0-5 4-5 8v2h5m0-10v18"/>',
+  book:'<path d="M12 5v16M12 5C9 3 5 3 3 4v14c3-1 6-1 9 1 3-2 6-2 9-1V4c-2-1-6-1-9 1Z"/><path d="M7.5 7.5v5m-2-3h4"/>',
+  briefcase:'<rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12a20 20 0 0 0 18 0m-11 1v2h4v-2"/>',
+  coffee:'<path d="M4 9h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM17 10h2a2.5 2.5 0 0 1 0 5h-2M3 22h17M8 2v3m4-3v3"/>',
+  moon:'<path d="M20.4 15.4a9 9 0 0 1-11.8-11.8A9 9 0 1 0 20.4 15.4Z"/>',
+  sunrise:'<path d="M2 18h20M5 22h14M7 18a5 5 0 1 1 10 0M12 2v6m-3-3 3-3 3 3M3 11l2 2m16-2-2 2"/>',
+  sun:'<circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4m0-14.2-1.4 1.4M6.3 17.7l-1.4 1.4"/>',
+  stars:'<path d="M17.5 18.4A8.5 8.5 0 0 1 7.6 5a8.5 8.5 0 1 0 9.9 13.4ZM17 3v6m-3-3h6m0 6v4m-2-2h4"/>',
+  trash:'<path d="M4 6h16M9 6V3h6v3M6 6l1 14a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1l1-14M10 10v7m4-7v7"/>',
+  washer:'<rect x="4" y="3" width="16" height="19" rx="2"/><path d="M4 7h16m-12-2h.01m3 0h.01"/><circle cx="12" cy="14" r="4"/><path d="M8 14c1.3-1 2.7-1 4 0s2.7 1 4 0"/>',
+  brush:'<path d="m15 3 6 6-8.5 8.5L6 11zM6 11l-3 5 5 5 4.5-3.5M16 6l3 3M5 15l4 4"/>',
+  sparkle:'<path d="m12 2 2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5zM20 2v4m-2-2h4M4 18v4m-2-2h4"/>',
+  church:'<path d="M12 2v5m-2.5-2.5h5M4 21V12l8-6 8 6v9zM9.5 21v-5a2.5 2.5 0 0 1 5 0v5M4 13H2m18 0h2"/>',
+  calendarDay:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/><rect x="9" y="13" width="6" height="5" rx="1"/>',
+  calendarWeek:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18M7 14h10M7 17h10"/>',
+  calendarMonth:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18M7 14h.01m5 0h.01m5 0h.01M7 17h.01m5 0h.01m5 0h.01" stroke-width="2.5"/>',
+  grid:'<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>',
+  settings:'<path d="M10 2h4l.7 2.5 2 .9L19 4l2 3.5-1.8 1.9.3 2.1L22 13l-1 4-2.8.1-1.5 1.5-.1 2.8-4 1-1.5-2.5-2.1-.3L7 21.4l-3.5-2 1.4-2.3-.9-2L1.5 14v-4L4 9l.9-2L3.5 4.6l3.5-2 1.9 1.8 1.1-.4z" transform="translate(1 1) scale(.92)"/><circle cx="12" cy="12" r="3"/>',
+  left:'<path d="m15 18-6-6 6-6"/>',
+  right:'<path d="m9 18 6-6-6-6"/>',
+  close:'<path d="m6 6 12 12M18 6 6 18"/>',
+  check:'<path d="m5 12 4 4L19 6"/>',
+  minus:'<path d="M5 12h14"/>',
+  circle:'<circle cx="12" cy="12" r="8"/>',
+  swap:'<path d="M3 7h17m-4-4 4 4-4 4M21 17H4m4-4-4 4 4 4"/>'
+};
+export function icon(name){return '<svg class="ui-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">'+(paths[name]||paths.circle)+'</svg>'}

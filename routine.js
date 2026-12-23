@@ -8,18 +8,18 @@ export const fmt=(d,opts)=>new Intl.DateTimeFormat('pt-BR',opts).format(d);
 const anchor=new Date(2026,11,21);
 export function role(d,checks={}){const normal=Math.abs(diff(d,anchor))%2===0;return normal!==Boolean(checks.__swap)?{A:'Alefy',B:'Medley'}:{A:'Medley',B:'Alefy'}}
 export const categories={
- casa:{name:'Casa',icon:'🏠',color:'casa',description:'Limpeza, organização, lixo e roupa'},
- maite:{name:'Maitê',icon:'🧸',color:'maite',description:'Cuidados, banho, mamadeira e sono'},
- comida:{name:'Comida',icon:'🍽️',color:'comida',description:'Preparo, refeições, café e lanches'},
- espiritual:{name:'Espiritual',icon:'🙏',color:'espiritual',description:'Devocional e culto'},
- trabalho:{name:'Trabalho',icon:'💼',color:'trabalho',description:'Demandas profissionais e pessoais'},
- descanso:{name:'Tempo livre',icon:'☕',color:'descanso',description:'Descanso, casal e momentos individuais'}
+ casa:{name:'Casa',icon:'home',color:'casa',description:'Limpeza, organização, lixo e roupa'},
+ maite:{name:'Maitê',icon:'baby',color:'maite',description:'Cuidados, banho, mamadeira e sono'},
+ comida:{name:'Comida',icon:'utensils',color:'comida',description:'Preparo, refeições, café e lanches'},
+ espiritual:{name:'Espiritual',icon:'book',color:'espiritual',description:'Devocional e culto'},
+ trabalho:{name:'Trabalho',icon:'briefcase',color:'trabalho',description:'Demandas profissionais e pessoais'},
+ descanso:{name:'Tempo livre',icon:'coffee',color:'descanso',description:'Descanso, casal e momentos individuais'}
 };
 export const periods=[
- {id:'madrugada',name:'Madrugada',icon:'☾',range:'00h–07h'},
- {id:'manhã',name:'Manhã',icon:'☀',range:'07h–12h'},
- {id:'tarde',name:'Tarde',icon:'◐',range:'12h–18h'},
- {id:'noite',name:'Noite',icon:'☾',range:'18h–00h'}
+ {id:'madrugada',name:'Madrugada',icon:'moon',range:'00h–07h'},
+ {id:'manhã',name:'Manhã',icon:'sunrise',range:'07h–12h'},
+ {id:'tarde',name:'Tarde',icon:'sun',range:'12h–18h'},
+ {id:'noite',name:'Noite',icon:'stars',range:'18h–00h'}
 ];
 export const nowPeriod=()=>{let h=new Date().getHours();return h<7?'madrugada':h<12?'manhã':h<18?'tarde':'noite'};
 const meta=Object.fromEntries(Object.entries({
@@ -37,7 +37,7 @@ const meta=Object.fromEntries(Object.entries({
 export function visibleTasks(d,checks={},person='Ambos'){return tasks(d,checks).filter(t=>person==='Ambos'||t.owner===person||t.owner==='Ambos')}
 export function resolved(value){return value===true||value==='skipped'}
 export function stats(list,checks={}){return {total:list.length,done:list.filter(t=>checks[t.id]===true).length,skipped:list.filter(t=>checks[t.id]==='skipped').length,resolved:list.filter(t=>resolved(checks[t.id])).length,pending:list.filter(t=>!resolved(checks[t.id])).length}}
-export function specials(d){let result=[];if([1,3,5].includes(d.getDay()))result.push({id:'lixo',name:'Lixo',icon:'🗑️'});if([3,6].includes(d.getDay()))result.push({id:'roupa',name:'Roupa',icon:'🧺'});if(d.getDay()===6){result.push({id:'banheiro',name:'Banheiro',icon:'🧽'});if(d.getDate()<=28)result.push({id:'faxina',name:'Faxina',icon:'✨'})}if([0,3].includes(d.getDay()))result.push({id:'culto',name:'Culto',icon:'⛪'});return result}
+export function specials(d){let result=[];if([1,3,5].includes(d.getDay()))result.push({id:'lixo',name:'Lixo',icon:'trash'});if([3,6].includes(d.getDay()))result.push({id:'roupa',name:'Roupa',icon:'washer'});if(d.getDay()===6){result.push({id:'banheiro',name:'Banheiro',icon:'brush'});if(d.getDate()<=28)result.push({id:'faxina',name:'Faxina',icon:'sparkle'})}if([0,3].includes(d.getDay()))result.push({id:'culto',name:'Culto',icon:'church'});return result}
 const task=(id,time,title,owner,detail="",period="manhã",days=null,optional=false)=>({id,time,title,owner,detail,period,days,optional,...(meta[id]||{category:id.startsWith("faxina-cuidado")?"maite":"casa",minute:970})});
 export function tasks(d,checks={}){let {A,B}=role(d,checks),dow=d.getDay();let all=[
  task('mama-manha','06h–07h','Mamadeira da madrugada',A,'Se Maitê acordar · trocar se a noite tiver sido difícil','madrugada',null,true),
