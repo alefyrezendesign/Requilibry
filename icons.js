@@ -1,5 +1,9 @@
 // Small, locally bundled outline icon set. No external font or network dependency.
 const paths={
+  pill:'<path d="M4.5 19.5a5 5 0 0 1 0-7.1l7.9-7.9a5 5 0 0 1 7.1 7.1l-7.9 7.9a5 5 0 0 1-7.1 0ZM8.5 8.5l7 7"/>',
+  plus:'<path d="M5 12h14M12 5v14"/>',
+  away:'<path d="M10 4H4v16h6M9 12h12m-5-5 5 5-5 5"/>',
+  edit:'<path d="m4 16 13-13 4 4-13 13-5 1zM14 6l4 4"/>',
   user:'<circle cx="12" cy="7.5" r="3.5"/><path d="M4.5 21v-2.5a5 5 0 0 1 5-5h5a5 5 0 0 1 5 5V21"/>',
   users:'<path d="M16 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2m18 0v-2a4 4 0 0 0-3-3.9M16 4.2a3.5 3.5 0 0 1 0 6.6"/><circle cx="9.5" cy="7.5" r="3.5"/>',
   clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',

@@ -363,3 +363,46 @@ dialog[open]{animation:pop .18s ease-out}
 .login-status{text-align:center;margin:12px 0 0}
 @media(max-width:1050px){.brand .wordmark{width:158px}}
 @media(max-width:550px){.brand .wordmark{width:150px}}
+
+/* Ajustes da agenda diária */
+.medicamento{--tint:#ffd8ce;--deep:#8c3728}
+.edit-day{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin-top:14px}
+.edit-day button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;border-radius:16px;min-height:66px;background:#efeaff;color:#44299c;font-size:14px;letter-spacing:-.025em}
+.edit-day [data-act=absence],.special.absence,.away-banner{background:#e0f6ef;color:#175847}
+.edit-day [data-act=medicine],.special.medicamento,.med-shortcut{background:#ffebe5;color:#873622}
+.med-shortcut.given{background:#f3f3f8;color:var(--ink)}
+.away-banner,.med-shortcut,.role-breakdown button{display:flex;gap:10px;align-items:center;text-align:left;padding:12px;border-radius:16px;width:100%;font-size:14px;line-height:1.35;margin-top:9px}
+.away-banner>span:nth-child(2),.med-shortcut>span:nth-child(2),.role-breakdown button>span:nth-child(2){flex:1;min-width:0;overflow-wrap:anywhere}
+.away-banner small,.med-shortcut small{display:block;font-size:13px;font-weight:500;color:inherit;margin-top:3px}
+.med-shortcut .category-icon{width:30px;height:30px;border-radius:10px}
+.med-shortcut .category-icon .ui-icon{width:18px;height:18px}
+.role-breakdown{max-height:44dvh;overflow:auto;margin-top:12px;border-block:1px solid var(--edge)}
+.role-breakdown button{margin:0;border-bottom:1px solid var(--edge);border-radius:0;padding-inline:0}
+.role-breakdown button .person{font-size:12px}
+.role-breakdown small{font-size:13px;font-variant-numeric:tabular-nums}
+.change-note{display:flex;align-items:center;gap:6px;background:#e1f6ec;color:#14543f;padding:6px 9px;border-radius:10px;width:fit-content;max-width:100%;font-weight:600;font-size:13px;line-height:1.4;margin-top:7px;overflow-wrap:anywhere;letter-spacing:0}
+.change-note.warn{background:#fff0c4;color:#654814}
+.change-note .ui-icon,.edit-date .ui-icon{width:16px;height:16px}
+.modal-content,.time-item,.swap-preview{overflow-wrap:anywhere}
+.task-description{white-space:pre-line}
+.planner label{display:block;min-width:0;font-size:14px;font-weight:600;margin:0 0 14px}
+.planner label small{font-size:13px;font-weight:400}
+.planner input,.planner select,.planner textarea{display:block;min-width:0;width:100%;max-width:100%;min-height:46px;margin:5px 0 0;border:1px solid var(--edge);background:var(--fog);border-radius:14px;color:var(--ink);font:inherit;font-weight:500;font-size:16px;padding:10px 12px;resize:vertical}
+.planner input[type=time]{appearance:none;-webkit-appearance:none;font-variant-numeric:tabular-nums}
+.planner input::-webkit-date-and-time-value{text-align:left}
+.edit-date{display:flex;align-items:center;gap:7px;font-size:14px;color:var(--muted);margin:-3px 0 20px}
+.time-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.plan-preview:not(:empty),.plan-error:not(:empty){background:#e8f8f3;color:#184c40;padding:14px;margin-bottom:15px;font-size:14px;border-radius:16px;line-height:1.45}
+.plan-preview:has(.change-note){padding:0;background:none}
+.plan-preview>span,.plan-preview strong,.plan-preview small{display:block;margin-top:5px}
+.plan-preview strong,.plan-preview small{margin-top:11px}
+.plan-preview ul{padding-left:18px}
+.plan-preview li{margin-top:4px}
+.plan-preview small{font-size:13px;color:#46655d}
+.plan-error:not(:empty){background:#fff0f1;color:#952335}
+.cal-icons,.cal-role{max-width:100%;line-height:1.24}
+.cal-role.single{overflow-wrap:anywhere}
+@media(hover:hover){.edit-day button:hover,.away-banner:hover,.med-shortcut:hover{filter:brightness(.97);transform:translateY(-1px)}}
+@media(max-width:440px){.edit-day button{font-size:13px}.role-breakdown button{gap:6px}.time-pair input{padding:9px 6px}}
+@media(max-width:360px){.edit-day{gap:4px}.edit-day button{font-size:12px}.modal-content{padding:18px}.cal-role.single{font-size:9px}}
+

@@ -21,3 +21,12 @@ Para manter o custo zero, usar o plano Spark, sem contratar recursos pagos; há 
 ## Interface de rotina
 
 A navegação possui as visões Hoje, Semana, Mês e Áreas. Filtros de pessoa, categoria, período e situação não alteram registros. Os detalhes, a conclusão e a dispensa de lembretes condicionais são acessíveis nos cartões. A troca de papéis é registrada no próprio documento daquele dia, na chave `checks.__swap`, sem alterar a alternância dos demais dias. As chaves de tarefas anteriores foram preservadas para manter o histórico.
+
+## Mudanças por data
+
+Em **Hoje**, escolha o dia da agenda e use **Nova tarefa**, **Ausência** ou **Medicamento**. Toque numa tarefa para editar e, se necessário, restaurar a versão da rotina. O café da Maitê fica com uma pessoa, por padrão quem prepara o jantar.
+
+- Em **Ausência**, informe quem sai e o intervalo. Confira a prévia antes de salvar. O outro adulto cobre os cuidados e as tarefas transferíveis naquele período. Os horários pessoais e a limpeza que exigem reorganização ficam sinalizados. Para atravessar a meia-noite, use dois registros, terminando o primeiro às 00h. Toque na faixa de cobertura para ajustar ou cancelar.
+- Em **Medicamento**, crie um registro por horário, com responsável e orientação opcional. Confirme a administração informando quem deu e a hora real. Para corrigir uma confirmação, abra o registro, remova a marcação incorreta e registre novamente. A agenda não envia alarmes.
+- As exceções ficam em `checks.__plan` e as confirmações de administração em `checks.__given`. Essas alterações precisam de conexão e usam transações no Firestore. Mantenha os dados reais somente no aplicativo autenticado.
+
