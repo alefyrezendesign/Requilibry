@@ -1,4 +1,4 @@
-# Nossa rotina · Rotina Equilibrada
+# Requilibry · Rotina em família
 
 Aplicativo web familiar para organizar tarefas domésticas, cuidados com a filha, devocional, descanso e trabalho. Frontend HTML/CSS/JavaScript, hospedado na Vercel via GitHub; Firebase Authentication e Firestore para dados compartilhados.
 

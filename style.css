@@ -1,4 +1,4 @@
-/* Rotina Equilibrada • visual system */
+/* Requilibry • visual system */
 :root{
  --ink:#191824;--violet:#6546D9;--lavender:#C5B5FF;--paper:#fff;--fog:#f6f5fa;--muted:#666375;--edge:#e7e5ee;
  --blue:#A9D2FF;--pink:#FFC1DE;--gold:#FFE287;--lift:0 8px 28px #2716510b;
@@ -353,3 +353,13 @@ dialog[open]{animation:pop .18s ease-out}
  .today-button[data-act=agenda]{font-size:12px;padding:0 7px}
  .week-roles>div{display:grid;gap:2px}
 }
+
+/* Official horizontal wordmark, including the original clear space. */
+.wordmark{display:block;max-width:100%;height:auto;object-fit:contain}
+.brand{min-width:0}
+.brand .wordmark{width:184px}
+.login-brand{justify-content:center}
+.login-brand .wordmark{width:min(232px,86%)}
+.login-status{text-align:center;margin:12px 0 0}
+@media(max-width:1050px){.brand .wordmark{width:158px}}
+@media(max-width:550px){.brand .wordmark{width:150px}}
